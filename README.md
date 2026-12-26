@@ -15,7 +15,7 @@
 ## 🌿 Đôi nét về mình
 
 - 💼 **Công việc:** Sản xuất dược phẩm, tiêu chuẩn **GMP** & cải tiến liên tục (**Kaizen**).
-- 🎬 **Sáng tạo nội dung:** Sản xuất và chia sẻ **58+ video ngắn** theo 2 tuyến nội dung **Ký Ức Tuổi Thơ** và **Phim Phật Pháp / Tâm An**.
+- 🎬 **Sáng tạo nội dung:** Lưu trữ và chia sẻ **66 video** theo 3 chủ đề: **Ký Ức Tuổi Thơ**, **Phim Phật Pháp / Tâm An**, và **Video Truyền Động Lực**.
 - 🤖 **Học tập & Công nghệ:** Xây dựng công cụ, bài giảng tương tác HTML và ứng dụng AI phục vụ công việc hằng ngày.
 - 🌐 **Xem danh mục video đầy đủ:** [https://hungnguyenho.github.io/](https://hungnguyenho.github.io/)
 
@@ -27,7 +27,7 @@
 | :--- | :---: | :---: | :--- |
 | **Ký ức tuổi thơ** | 29 video `.mp4` | Công khai | [Mở thư mục Drive](https://drive.google.com/drive/folders/1j8SnLZ9k_IJ2yaikc9XFryd5WHuRQfPN) |
 | **PHIM PHẬT PHÁP** | 29 video `.mp4` | Công khai | [Mở thư mục Drive](https://drive.google.com/drive/folders/1ENUo57dxdy00DQN4KORqBbq-HoMXdmkJ) |
-| **Kho lưu trữ thứ 3** | Đang cập nhật | Riêng tư | [Mở thư mục Drive](https://drive.google.com/drive/folders/1aoWerbiAdJhHP3FpYJaXNoaJCkDmXkmZ) |
+| **Video truyền động lực** | 8 video `.mp4` | Được chia sẻ | [Mở thư mục Drive](https://drive.google.com/drive/folders/1aoWerbiAdJhHP3FpYJaXNoaJCkDmXkmZ) |
 
 ---
 
@@ -49,7 +49,15 @@
 - *Về nhà để việc ở cửa (Hoa sen)*
 - *Tổng hợp Phật Pháp (8 video)*
 
-👉 Xem **toàn bộ 58 video có tìm kiếm & lọc theo chủ đề** tại: **[hungnguyenho.github.io](https://hungnguyenho.github.io/)**
+**Video truyền động lực (8 video)**
+- *Đừng ngủ quên trên chiến thắng (Bộ phim hoàn chỉnh)*
+- *Kodak – Đừng ngủ quên trên chiến thắng*
+- *Nokia – Cho mình giỏi là đang đi lùi*
+- *Yahoo – Cơ hội không đợi người do dự*
+- *Konica – Biết buông để còn đi tiếp*
+- *Sen Xanh Vẫn Nở (v16 & v18)*
+
+👉 Xem **toàn bộ 66 video có tìm kiếm & lọc theo chủ đề** tại: **[hungnguyenho.github.io](https://hungnguyenho.github.io/)**
 
 ---
 
